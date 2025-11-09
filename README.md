@@ -217,14 +217,14 @@ Once you have the H2 Console open, you can work through the SQL exercises:
 
 ### Exercise Files Location:
 
-- **Exercise 1:** `exercises/exercise-1/README.md` (Super Easy)
-- **Exercise 2:** `exercises/exercise-2/README.md` (Easy)
-- **Exercise 3:** `exercises/exercise-3/README.md` (Easy-Medium)
-- **Exercise 4:** `exercises/exercise-4/README.md` (Medium)
-- **Exercise 5:** `exercises/exercise-5/README.md` (Medium-Advanced)
-- **Exercise 6:** `exercises/exercise-6/README.md` (Easy-Medium - UPDATE and DELETE)
-- **Exercise 7:** `exercises/exercise-7/README.md` (Medium - Table Management)
-- **Exercise 8:** `exercises/exercise-8/README.md` (Medium - Advanced Features)
+- **Exercise 1:** `exercises/01-basic-operations/README.md` (Super Easy)
+- **Exercise 2:** `exercises/02-filtering-sorting/README.md` (Easy)
+- **Exercise 3:** `exercises/03-aggregation-functions/README.md` (Easy-Medium)
+- **Exercise 4:** `exercises/04-advanced-filtering/README.md` (Medium)
+- **Exercise 5:** `exercises/05-subqueries/README.md` (Medium-Advanced)
+- **Exercise 6:** `exercises/06-update-delete/README.md` (Easy-Medium - UPDATE and DELETE)
+- **Exercise 7:** `exercises/07-table-management/README.md` (Medium - Table Management)
+- **Exercise 8:** `exercises/08-advanced-features/README.md` (Medium - Advanced Features)
 
 ### Quick Test Query
 
@@ -305,21 +305,21 @@ database-exercise-introduction-sql/
 ├── README.md                                  # This file
 ├── .gitignore                                 # Git ignore rules
 ├── exercises/                                 # Exercise materials
-│   ├── exercise-1/
+│   ├── 01-basic-operations/
 │   │   └── README.md
-│   ├── exercise-2/
+│   ├── 02-filtering-sorting/
 │   │   └── README.md
-│   ├── exercise-3/
+│   ├── 03-aggregation-functions/
 │   │   └── README.md
-│   ├── exercise-4/
+│   ├── 04-advanced-filtering/
 │   │   └── README.md
-│   ├── exercise-5/
+│   ├── 05-subqueries/
 │   │   └── README.md
-│   ├── exercise-6/
+│   ├── 06-update-delete/
 │   │   └── README.md
-│   ├── exercise-7/
+│   ├── 07-table-management/
 │   │   └── README.md
-│   └── exercise-8/
+│   └── 08-advanced-features/
 │       └── README.md
 └── src/
     └── main/
@@ -337,7 +337,7 @@ database-exercise-introduction-sql/
 ## 🎯 Next Steps
 
 1. **Start with Exercise 1:**
-   - Read `exercises/exercise-1/README.md`
+   - Read `exercises/01-basic-operations/README.md`
    - Open H2 Console and follow the exercise steps
 
 2. **Progress through exercises:**
