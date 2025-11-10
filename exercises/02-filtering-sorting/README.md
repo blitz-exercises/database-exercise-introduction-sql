@@ -83,7 +83,7 @@ Write a query to find products that cost between 50 and 200 (inclusive).
 - Task 4: Should show all 8 products sorted ascending by price
 - Task 5: Should show all 8 products sorted descending by price
 - Task 6: Should show 4 Electronics products sorted by price
-- Task 7: Should show 3 products (Mouse, Desk Chair, Keyboard)
+- Task 7: Should show 2 products (Desk Chair, Keyboard)
 
 ---
 

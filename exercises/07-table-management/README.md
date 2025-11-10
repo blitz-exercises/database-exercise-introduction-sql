@@ -25,7 +25,7 @@ INSERT INTO customers VALUES
 
 CREATE TABLE temp_data (
     id INT PRIMARY KEY,
-    value VARCHAR(50)
+    text VARCHAR(50)
 );
 
 INSERT INTO temp_data VALUES

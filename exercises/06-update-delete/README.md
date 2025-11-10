@@ -69,7 +69,7 @@ Delete all books that are not in stock.
 
 ### Task 7: Delete Based on Multiple Conditions
 
-Delete all Fiction books published before 1950.
+Delete all Fiction books published before 1952.
 
 **Hint:** Use `DELETE FROM books WHERE genre = 'Fiction' AND published_year < 1950;`
 
@@ -100,7 +100,7 @@ Write a query to show all remaining books, sorted by title.
 - After Task 4: Books before 1950 should have in_stock = false
 - After Task 5: 'Lord of the Flies' should be removed
 - After Task 6: All books with in_stock = false should be removed
-- After Task 7: 'The Great Gatsby' should be removed (Fiction, published 1925)
+- After Task 7: 'The Catcher in the Rye' should be removed (Fiction, published 1951)
 
 ---
 
